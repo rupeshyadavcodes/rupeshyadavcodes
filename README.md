@@ -1,18 +1,19 @@
-<img src="https://i.imgur.com/Q7L9kck.png" align="left" width="340" alt="ful1e5 with halo"/>
+<img src="https://i.imgur.com/Q7L9kck.png" align="left" width="340" alt="full5e5 with halo"/>
 
 ## **I'm Rupesh Yadav** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
 
-<a href="https://www.linkedin.com/in/rupesh-yadav-977575137/"><img src="https://img.shields.io/static/v1?label=&message=LINKEDIN&color=blue&style=for-the-badge&logo=linkedin"></a>
+> A Software Engineer focused on building scalable, reliable systems.
 
-### _Software Engineer <img src="img/developer.gif" width="27px" height="27px" >_
+<a href="https://www.linkedin.com/in/rupesh-yadav-977575137/">
+  <img src="https://img.shields.io/static/v1?label=&message=LINKEDIN&color=blue&style=for-the-badge&logo=linkedin">
+</a>
 
-### Bio <img src="img/icons8-task.gif"  width="25px" height="25px" >
+---
 
-- Backend systems, APIs, and architecture. `¯\_( ͡❛ ͜ʖ ͡❛)_/¯` <img src="img/icons8-checked.gif" width="20px" height="20px">
-
-- Node.js • Databases • Cloud <img src="img/icons8-checked.gif" width="20px" height="20px">
-
-- Focused on scale and reliability. <img src="img/icons8-checked.gif" width="20px" height="20px">
+### _Lead Software Engineer_ <img src="img/hacker.gif" width="27px" height="27px">
+- **Node.js • Databases • Cloud • System Design**
+- Building **scalable APIs & distributed systems**
+- Focused on **performance, load testing (Autocannon), scale & reliability**
 
 <br>
 
@@ -20,16 +21,35 @@
 
 ## Technology
 
-#### _Cloud Infra - CICD - Microservices_
+### _Backend & Architecture_
 
-[![My Skills](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,elasticsearch,kali,linux,ubuntu,jenkins,git,github,gitlab,bitbucket,githubactions,cloudflare,mongodb,postgres,nginx)](https://skillicons.dev)
+- REST APIs • Microservices • System Design
+- Authentication (JWT, OAuth, Social Login)
+- Authorization (RBAC, Guards, Policies)
+- Async processing, background jobs & integrations
 
-#### _Programming Languages & Frameworks_
+---
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,c,cs,cpp,java,spring,powershell,bash,py,pytorch,sklearn,tensorflow)](https://skillicons.dev)
+### _Performance • Scale • Reliability_
 
-#### _Testing & Documentation & Communication Tools_
+- Load testing APIs using **Autocannon**
+- Optimized Node.js services for **high concurrency**
+- Stateless services & horizontal scaling
+- Database indexing & query optimization
+- Logs, metrics & production debugging
 
-[![My Skills](https://skillicons.dev/icons?i=md,cypress,selenium,postman,notion,vscode,visualstudio,eclipse)](https://skillicons.dev)
+---
 
-</center>
+### _Programming Languages & Frameworks_
+
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,nest,js,react,angular,html,css,mongodb,postgres)](https://skillicons.dev)
+
+---
+
+
+
+### _Cloud Infra • CI/CD • Microservices_
+
+[![My Skills](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,elasticsearch,jenkins,git,github,gitlab,bitbucket,nginx,kibana,dynatrace)](https://skillicons.dev)
+
+---
