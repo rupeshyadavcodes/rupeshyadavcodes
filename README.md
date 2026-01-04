@@ -1,16 +1,29 @@
-Experienced in Software Development.
+<img src="https://i.imgur.com/Q7L9kck.png" align="left" width="340" alt="ful1e5 with halo"/>
 
-My Skillsets:
+## **I'm Rupesh Yadav** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<a href="https://www.linkedin.com/in/rupesh-yadav-977575137/"><img src="https://img.shields.io/static/v1?label=&message=LINKEDIN&color=blue&style=for-the-badge&logo=linkedin"></a>
 
-• 4+ years of experience in developing web applications using Node.js and related technologies.
+### *Software Engineer <img src="img/icons8-maintenance.gif" width="27px" height="27px" >*
 
-• Experience in developing RESTful APIs and integrating with various databases, such as MongoDB and PostgreSQL.
+### Bio <img src="img/icons8-task.gif"  width="25px" height="25px" >
 
-• Expertise in writing clean, efficient, and maintainable code using modern coding practices and tools, such as Git, JIRA, and agile methodologies.
+- Backend systems, APIs, and architecture. `¯\_( ͡❛ ͜ʖ ͡❛)_/¯` <img src="img/icons8-checked.gif" width="20px" height="20px">
 
-• Excellent problem-solving and analytical skills, with a passion for staying up-to-date with the latest trends and technologies in web development.
+- Node.js • Databases • Cloud  <img src="img/icons8-checked.gif" width="20px" height="20px">
 
-<!---
-shido94/shido94 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Focused on scale and reliability. <img src="img/icons8-checked.gif" width="20px" height="20px">
+
+<br>
+
+---
+## Technology
+
+#### _Cloud Infra - CICD - Microservices_
+  [![My Skills](https://skillicons.dev/icons?i=aws,azure,terraform,ansible,docker,kubernetes,elasticsearch,prometheus,grafana,kali,linux,ubuntu,jenkins,git,github,gitlab,bitbucket,githubactions,cloudflare,mongodb,postgres,nginx)](https://skillicons.dev)
+#### _Programming Languages & Frameworks_
+  [![My Skills](https://skillicons.dev/icons?i=html,css,js,c,cs,cpp,java,spring,powershell,bash,py,pytorch,sklearn,tensorflow)](https://skillicons.dev)
+#### _Testing & Documentation & Communication Tools_
+  [![My Skills](https://skillicons.dev/icons?i=md,cypress,selenium,postman,notion,vscode,visualstudio,eclipse)](https://skillicons.dev)
+
+
+</center>
